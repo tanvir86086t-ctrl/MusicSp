@@ -7,22 +7,22 @@ from pyrogram import filters
 load_dotenv()
 
 # Get this value from my.telegram.org/apps
-API_ID = int(getenv("API_ID", "0"))
-API_HASH = getenv("API_HASH", None)
+API_ID = int(getenv("34205111", "0"))
+API_HASH = 5ed674e72f7f0859ad94e6216668e566", None)
 
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("BOT_TOKEN", None)
+BOT_TOKEN = getenv("9020319960:AAHoQNlds39kXziqdRol1v-SKDgcwyLG-4Q", None)
 
 # Get your mongo url from cloud.mongodb.com
-MONGO_DB_URI = getenv("MONGO_DB_URI", None)
+MONGO_DB_URI = getenv("mongodb+srv://mrtanbir341_db_user:GoeVKVhrhE2xU%2FWu@tanbir1.iomaasr.mongodb.net/?compressors=zlib", None)
 
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 1700))
 
 # Chat id of a group for logging bot's activities
-LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", "0"))
+LOG_GROUP_ID = int(getenv("1004294042096", "0"))
 
 # Get this value from @MissRose_Bot on Telegram by /id
-OWNER_ID = int(getenv("OWNER_ID", "0"))
+OWNER_ID = int(getenv("7198873848", "0"))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
@@ -31,7 +31,7 @@ HEROKU_APP_NAME = getenv("HEROKU_APP_NAME")
 HEROKU_API_KEY = getenv("HEROKU_API_KEY")
 
 API_URL = getenv("API_URL", "https://apisparrow.site") #youtube song url
-API_KEY = getenv("API_KEY", None) # Get This API KEY FROM OWNER: @SpYtAPIBot
+API_KEY = getenv("sparrow2cUnxIaJ0SNImWTIdc6sCdme", None) # Get This API KEY FROM OWNER: @SpYtAPIBot
 
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
