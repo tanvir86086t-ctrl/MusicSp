@@ -19,10 +19,10 @@ MONGO_DB_URI = getenv("mongodb+srv://mrtanbir341_db_user:GoeVKVhrhE2xU%2FWu@tanb
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 1700))
 
 # Chat id of a group for logging bot's activities
-LOG_GROUP_ID = int(getenv("1004294042096", "0"))
+LOG_GROUP_ID = int(getenv("1004294042096", "1004294042096"))
 
 # Get this value from @MissRose_Bot on Telegram by /id
-OWNER_ID = int(getenv("7198873848", "0"))
+OWNER_ID = int(getenv("7198873848", "7198873848"))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
