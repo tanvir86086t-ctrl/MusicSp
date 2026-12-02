@@ -8,7 +8,7 @@ load_dotenv()
 
 # Get this value from my.telegram.org/apps
 API_ID = int(getenv("34205111", "0"))
-API_HASH = 5ed674e72f7f0859ad94e6216668e566", None)
+API_HASH = "5ed674e72f7f0859ad94e6216668e566", None)
 
 # Get your token from @BotFather on Telegram.
 BOT_TOKEN = getenv("9020319960:AAHoQNlds39kXziqdRol1v-SKDgcwyLG-4Q", None)
